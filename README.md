@@ -81,6 +81,11 @@ Atuo no desenvolvimento de software, automação de processos e criação de sol
       <p align="center">
         <b>Tech:</b> Python, Django, Bootstrap 5, JS, SQLite
       </p>
+      <p align="center">
+        <a href="https://sistemadegerenciamentoonline.onrender.com">
+          <img src="https://img.shields.io/badge/Ver_Online-0891B2?style=for-the-badge&logo=render&logoColor=white" />
+        </a>
+      </p>
     </td>
   </tr>
   <tr>
