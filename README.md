@@ -113,6 +113,22 @@ Atuo no desenvolvimento de software, automação de processos e criação de sol
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">🖥️ Sistema de Gerenciamento Desktop (v1.2.10)</h3>
+      <p align="center">
+        Aplicação desktop para gestão operacional local, controle de cadastros e rotinas administrativas com pacote de instalação/execução pronto para uso.
+      </p>
+      <p align="center">
+        <b>Tech:</b> Python, SQLite, Windows
+      </p>
+      <p align="center">
+        <a href="https://github.com/KevenLucas025/Sistema-de-Gerenciamento---Download/releases/download/v1.2.10/Sistema-de-Gerenciamento.zip">
+          <img src="https://img.shields.io/badge/Baixar_Sistema_Desktop_(v1.2.10)-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
