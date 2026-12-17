@@ -4,6 +4,8 @@ Sou Desenvolvedor Python, formado em **Análise e Desenvolvimento de Sistemas**,
 
 Gosto de transformar necessidades do dia a dia em soluções práticas, desenvolvendo aplicações que otimizam processos e facilitam tarefas.
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Python;Especialista+em+Automa%C3%A7%C3%A3o;Desenvolvedor+de+Sistemas;Explorando+Django+e+novas+tecnologias" />
+
 ### 🚀 Sobre mim
 
 - 💻 Desenvolvedor Python.
