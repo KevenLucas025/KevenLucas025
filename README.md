@@ -1,13 +1,8 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:4f46e5,100:7c3aed&height=220&section=header&text=Keven%20Lucas&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Web%20%26%20Automation%20Developer&descAlignY=58&descSize=18&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:4f46e5,100:7c3aed&height=220&section=header&text=Keven%20Lucas&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Software%20Developer&descAlignY=58&descSize=18&animation=fadeIn)
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python+%F0%9F%90%8D;Automa%C3%A7%C3%A3o+de+Processos+e+Web+Scraping+%E2%9A%99%EF%B8%8F;Sistemas+Web+com+Django+%26+JavaScript+%F0%9F%92%BB;Transformando+ideias+em+solu%C3%A7%C3%B5es!" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=KevenLucas025&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0891b2&style=flat-square" alt="Visualizações do Perfil" />
-<img src="https://img.shields.io/github/followers/KevenLucas025?label=Seguidores&style=flat-square&color=4f46e5" alt="Seguidores" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python+%F0%9F%90%8D;Automa%C3%A7%C3%A3o+de+Processos+%E2%9A%99%EF%B8%8F;Desenvolvimento+de+Sistemas+%F0%9F%92%BB;Transformando+ideias+em+solu%C3%A7%C3%B5es!" alt="Typing SVG" />
 
 </div>
 
@@ -17,7 +12,7 @@
 
 Olá! Sou **Keven Lucas**, Desenvolvedor Python e Analista de Suporte Técnico N2, formado em **Tecnologia em Análise e Desenvolvimento de Sistemas**.
 
-Atuo no desenvolvimento de software, automação de processos e criação de soluções tecnológicas que simplificam tarefas repetitivas e otimizam operações reais. Gosto de transformar problemas do dia a dia em sistemas funcionais, priorizando código organizado, boa experiência de uso e evolução constante.
+Atuo no desenvolvimento de software, automação de processos e criação de soluções tecnológicas que simplificam tarefas e otimizam operações reais. Gosto de transformar problemas do dia a dia em sistemas funcionais, priorizando código organizado, boa experiência de uso e evolução constante.
 
 - 💻 Desenvolvimento de sistemas web full-stack e aplicações desktop.
 - ⚙️ Automação de fluxos, web scraping e integração entre sistemas.
