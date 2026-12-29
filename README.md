@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Sou **Keven Lucas**, Desenvolvedor Python e Analista de Suporte Técnico N2, formado em **Tecnologia em Análise e Desenvolvimento de Sistemas**.
+Olá! Sou **Keven Lucas**, Desenvolvedor Python e  formado em **Tecnólogo em Análise e Desenvolvimento de Sistemas**.
 
 Atuo no desenvolvimento de software, automação de processos e criação de soluções tecnológicas que simplificam tarefas e otimizam operações reais. Gosto de transformar problemas do dia a dia em sistemas funcionais, priorizando código organizado, boa experiência de uso e evolução constante.
 
@@ -18,7 +18,6 @@ Atuo no desenvolvimento de software, automação de processos e criação de sol
 - ⚙️ Automação de fluxos, web scraping e integração entre sistemas.
 - 🐍 Foco principal em **Python** e **Django**.
 - 🎨 Criação de interfaces modernas (Dark/Light mode) com HTML, CSS, JavaScript e Bootstrap.
-- 🛠️ Experiência prática em suporte técnico N2, análise de dados e resolução de problemas.
 
 ---
 
